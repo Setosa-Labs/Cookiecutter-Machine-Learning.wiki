@@ -1,2 +1,3 @@
   * [Advanced Pip example for Conda's environment.yml](https://github.com/conda/conda/tree/1d0e23ed17a8f050051ae911b21f4ef22f8c6277/tests/conda_env/support/advanced-pip)
   * [A cookiecutter template for conda packages using Python](https://github.com/conda/cookiecutter-conda-python)
+  * [https://www.python.org/dev/peps/pep-0338/](https://www.python.org/dev/peps/pep-0338/)
