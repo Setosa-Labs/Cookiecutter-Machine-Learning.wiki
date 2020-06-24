@@ -2,3 +2,7 @@
   * [A cookiecutter template for conda packages using Python](https://github.com/conda/cookiecutter-conda-python)
   * [PEP 338 - Executing modules as scripts](https://www.python.org/dev/peps/pep-0338/)
       * [Command line -m option](https://docs.python.org/3/using/cmdline.html#cmdoption-m)
+  * Conda Issues:
+      * https://github.com/conda/conda/issues/7248
+      * https://github.com/conda/conda-build/issues/1677
+  
