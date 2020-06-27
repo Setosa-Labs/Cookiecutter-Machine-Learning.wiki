@@ -7,4 +7,5 @@
       * https://github.com/conda/conda-build/issues/1677
       * https://github.com/conda/conda/pull/3500
       * https://github.com/conda/conda/pull/5265
+      * https://github.com/conda/conda/issues/6805
   
